@@ -1,0 +1,15 @@
+* { box-sizing:border-box }
+body { margin:0; background:#152922; color:#f4faf5; font:14px/1.6 "Segoe UI","Microsoft YaHei",sans-serif }
+header { display:flex; align-items:center; gap:8px; padding:12px 16px; border-bottom:1px solid #355147; app-region:drag }
+strong { flex:1; color:#8ee3bb; font-size:16px }
+button { app-region:no-drag; font:inherit; color:inherit; background:#304b41; border:none; border-radius:7px; padding:5px 10px; cursor:pointer }
+button:hover { background:#47685b }
+main { padding:16px 20px; overflow-wrap:anywhere }
+article { font-size:20px; margin-bottom:14px }
+.term { background:none; padding:0; border-radius:3px }
+.term:hover, .term:focus { color:#91efc4; text-decoration:underline }
+.translate { display:block; margin-top:6px; font-size:13px; color:#abeacc }
+
+#status { color:#b1ccbf; margin-top:12px; font-size:13px }
+#answer,textarea { margin-top:12px; padding:12px; border-radius:10px; background:#203d33; white-space:pre-wrap; font-size:16px }
+textarea { width:100%; color:inherit; margin-bottom:10px; border:1px solid #7bb79e; resize:vertical }
